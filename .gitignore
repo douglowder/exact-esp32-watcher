@@ -1,0 +1,3 @@
+build/
+firmware/watcher_stream/src/
+__pycache__/

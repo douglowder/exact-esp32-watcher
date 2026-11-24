@@ -1,0 +1,12 @@
+exact-esp32-watcher
+Copyright (c) 2026 650 Industries, Inc. (Expo)
+
+This product includes software developed by Espressif Systems:
+
+  firmware/watcher_stream/esp_lcd_spd2010.c
+  firmware/watcher_stream/esp_lcd_spd2010.h
+
+Licensed under the Apache License, Version 2.0. See
+firmware/watcher_stream/LICENSE.esp_lcd_spd2010 for the full license text.
+
+Everything else in this repository is under the MIT License; see LICENSE.

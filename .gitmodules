@@ -1,0 +1,3 @@
+[submodule "exact-cpp"]
+	path = exact-cpp
+	url = https://github.com/douglowder/exact-cpp.git
